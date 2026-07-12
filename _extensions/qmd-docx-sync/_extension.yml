@@ -1,0 +1,8 @@
+title: qmd-docx-sync
+author: paytonej
+version: 0.1.4
+quarto-required: ">=1.2.0"
+contributes:
+  metadata:
+    qmd-docx-sync:
+      version: 0.1.0

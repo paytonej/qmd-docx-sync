@@ -1,0 +1,36 @@
+---
+title: "Test Report"
+format: docx
+---
+
+## Introduction
+
+<!-- [Reviewer] re: "quick brown fox": Is this the right animal? -->
+The very quick brown fox jumps over the dog.
+
+This is computed inline: `r mean(x)` and normal text.
+
+::: {.callout-note}
+Note block content here.
+
+This paragraph is entirely new, added directly in Word.
+
+![](images/docx-figure-1.png)
+:::
+
+<!-- [Reviewer] re: "First item": Should this be first or last? -->
+- First item
+- Second item (updated)
+- Third item
+
+| Name  | Points |
+|-------|--------|
+| Apple | 1      |
+| B     | 2      |
+
+```{python}
+#| label: fig-plot
+import matplotlib.pyplot as plt
+```
+
+See @fig-plot for details.
